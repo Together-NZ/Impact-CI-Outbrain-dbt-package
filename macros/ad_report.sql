@@ -8,6 +8,7 @@ ad_data AS (
         JSON_VALUE(data, '$.metrics.impressions') AS impressions,
         JSON_VALUE(data, '$.metrics.spend') AS media_cost,
         JSON_VALUE(data, '$.date') AS date,
+        JSON_VALUE(data, '$.metrics.conversions') AS conversions,
         _sdc_extracted_at,
         ROW_NUMBER() OVER (
             PARTITION BY
