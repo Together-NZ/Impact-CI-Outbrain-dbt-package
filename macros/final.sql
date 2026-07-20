@@ -1,8 +1,8 @@
 {% macro final() %}
 final AS (
     SELECT
-        * EXCEPT (ad_id, _sdc_extracted_at, row_num, campaign_name),
-        cam.campaign_name AS campaign_name,
+        * EXCEPT (ad_id, _sdc_extracted_at, row_num, campaign_name,campaign_id),
+        cam.campaign_name AS campaign_name,cam.campaign_id AS campaign_id,
         CASE
             WHEN ARRAY_LENGTH(SPLIT(cam.campaign_name, '_')) > 9
             THEN SPLIT(cam.campaign_name, '_')[OFFSET(1)]
