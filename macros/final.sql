@@ -20,7 +20,6 @@ final AS (
         END AS ad_format,
         'Other' AS ad_format_detail,
         'Outbrain' AS publisher,
-        'Outbrain' AS platform,
         'Other' AS creative_descr,
         'Other' AS media_format,
         ad_name AS creative_name
